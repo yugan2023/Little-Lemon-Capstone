@@ -1,0 +1,292 @@
+* {
+  box-sizing: border-box;
+}
+:root {
+  --pine: #304d43;
+  --sun: #f4ce14;
+  color: #203a32;
+  background: #fffcf5;
+  font:
+    17px/1.55 system-ui,
+    sans-serif;
+}
+.wrap {
+  width: min(1100px, 89%);
+  margin: auto;
+}
+main {
+  min-height: 75vh;
+  outline: none;
+}
+a {
+  color: inherit;
+  text-decoration: none;
+}
+a:hover {
+  text-decoration: underline;
+}
+:focus-visible {
+  outline: 3px solid #ad431e;
+  outline-offset: 4px;
+}
+nav,
+footer .wrap,
+.brand,
+.btn,
+h3 {
+  display: flex;
+  align-items: center;
+}
+nav,
+footer .wrap {
+  gap: clamp(15px, 3vw, 44px);
+  padding: 20px 0;
+  font-weight: 600;
+}
+.brand {
+  margin-right: auto;
+  font: bold 26px Georgia;
+  gap: 10px;
+  white-space: nowrap;
+}
+.btn {
+  display: inline-flex;
+  justify-content: center;
+  gap: 28px;
+  background: var(--sun);
+  color: #172e25;
+  padding: 14px 23px;
+  font: bold 16px system-ui;
+  border: 0;
+  border-radius: 12px;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+.btn:hover {
+  background: #ffdf48;
+  text-decoration: none;
+}
+.btn:disabled {
+  opacity: 0.65;
+  cursor: wait;
+}
+.hero,
+footer {
+  background: var(--pine);
+  color: white;
+}
+.hero .btn {
+  margin-top: 18px;
+}
+.split,
+.booking {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+  gap: 7%;
+}
+.hero .split {
+  padding: 55px 0;
+}
+img {
+  display: block;
+  width: 100%;
+  object-fit: cover;
+  border-radius: 18px;
+}
+.split img {
+  height: 355px;
+}
+.hero img {
+  border-radius: 130px 20px 20px 20px;
+}
+small {
+  font-size: 12px;
+  letter-spacing: 0.17em;
+  text-transform: uppercase;
+  font-weight: 750;
+}
+.hero small {
+  color: #f6eab5;
+}
+h1,
+h2,
+h3,
+legend {
+  font:
+    normal clamp(38px, 5vw, 64px) / 1.05 Georgia,
+    serif;
+  letter-spacing: -0.04em;
+  margin: 14px 0 22px;
+}
+.hero h1 {
+  color: var(--sun);
+  font-size: clamp(54px, 7vw, 89px);
+}
+p {
+  max-width: 46ch;
+}
+.hero p {
+  font-size: 20px;
+}
+.block {
+  padding: 62px 0;
+}
+h2 {
+  font-size: clamp(37px, 4vw, 52px);
+  margin-bottom: 32px;
+}
+.grid,
+fieldset {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 26px;
+}
+article img {
+  aspect-ratio: 1.45;
+}
+h3 {
+  font-size: 26px;
+  justify-content: space-between;
+  margin: 22px 0 12px;
+}
+h3 span {
+  font: 700 17px system-ui;
+  color: #9c421f;
+}
+article p,
+.note,
+.status {
+  color: #52645c;
+  font-size: 16px;
+  margin: 0;
+}
+.block + .block {
+  border-top: 1px solid #d1d7cc;
+}
+footer .wrap {
+  padding: 32px 0;
+  font-size: 15px;
+}
+.booking {
+  align-items: start;
+  grid-template-columns: 4fr 5fr;
+}
+.booking img {
+  height: 218px;
+  margin: 27px 0 14px;
+}
+form {
+  border: 1px solid #dbdfd5;
+  padding: clamp(18px, 3vw, 40px);
+  background: white;
+  border-radius: 20px;
+}
+fieldset {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  border: 0;
+  margin: 0;
+  padding: 0;
+  gap: 18px;
+  min-width: 0;
+}
+legend {
+  font-size: 32px;
+  padding: 0;
+}
+label {
+  display: block;
+  font-weight: 650;
+  font-size: 15px;
+  margin-bottom: 6px;
+}
+input,
+select {
+  min-width: 0;
+  width: 100%;
+  padding: 11px 9px;
+  border: 1px solid #81928b;
+  border-radius: 8px;
+  color: inherit;
+  background: white;
+  font: 16px system-ui;
+  height: 48px;
+}
+.status,
+.field:nth-last-child(-n + 2) {
+  grid-column: 1/-1;
+}
+.status {
+  font-size: 14px;
+}
+form .btn {
+  width: 100%;
+  margin-top: 25px;
+}
+.error {
+  font-size: 14px;
+  color: #a22b17;
+}
+[aria-invalid="true"] {
+  border-color: #a22b17;
+}
+.confirmation {
+  text-align: center;
+  padding: 12vh 0;
+}
+.confirmation p {
+  margin: 16px auto;
+}
+.confirmation .btn {
+  margin-top: 20px;
+}
+@media (max-width: 760px) {
+  nav,
+  footer .wrap {
+    flex-wrap: wrap;
+    justify-content: space-between;
+    font-size: 15px;
+    gap: 14px;
+  }
+  .brand {
+    width: 100%;
+    justify-content: center;
+  }
+  nav .btn {
+    padding: 11px;
+    font-size: 14px;
+  }
+  .split,
+  .grid,
+  .booking {
+    grid-template-columns: 100%;
+    gap: 30px;
+  }
+  .hero .split,
+  .block {
+    padding: 36px 0;
+  }
+  .split img {
+    height: 245px;
+  }
+  .hero img {
+    border-radius: 80px 14px 14px;
+  }
+  footer .wrap {
+    flex-direction: column;
+  }
+}
+@media (max-width: 490px) {
+  fieldset {
+    grid-template-columns: 100%;
+  }
+  nav {
+    gap: 8px;
+  }
+  nav .btn {
+    padding: 10px 8px;
+  }
+  .wrap {
+    width: 92%;
+  }
+}
